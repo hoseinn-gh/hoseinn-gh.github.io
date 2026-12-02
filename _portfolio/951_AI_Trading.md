@@ -4,7 +4,7 @@ excerpt: "Research project testing whether technical indicators and price-cycle 
 collection: portfolio
 ---
 
-A research project testing whether technical indicators and the cyclical structure of price can predict short-term moves in a single stock well enough to beat a fee-adjusted Buy & Hold. It was carried out remotely in Summer 2025, using TotalEnergies as the test asset.
+A research project testing whether technical indicators and the cyclical structure of price can predict short-term moves in a single stock well enough to beat a fee-adjusted Buy & Hold. It was carried out remotely (France) in Summer 2025, using TotalEnergies as the test asset.
 
 Background
 ======
