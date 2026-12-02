@@ -38,7 +38,7 @@ Research Projects
   [Dr. Nader Karimi](https://scholar.google.com/citations?user=mZGNr2QAAAAJ&hl=en),
   implementing the JPEG AI learned image compression model in hardware and aiming to
   improve its speed, resource usage or energy consumption.
-* **AI-Based Trading:** research project comparing five trading strategies, including an LSTM model, using multi-window backtesting against a fee-adjusted Buy & Hold benchmark.
+* **AI-Based Trading:** research project comparing slope-, MACD- and cycle-based strategies and an LSTM model, using multi-window backtesting against a fee-adjusted Buy & Hold benchmark.
 
 Projects
 ======
