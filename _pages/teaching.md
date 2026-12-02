@@ -61,15 +61,15 @@ lab. Having taught the course twice already, I had a clear sense of which
 concepts reliably cause trouble and could design exercises that met them
 directly.
 
-Research project
-======
+**Research Project**
+
 *AI-Based Trading, France (Remote), Summer 2025*
 
-Investigated whether technical indicators and price-cycle structure could predict short-term movement in a stock's price.
+An independent research project investigating whether technical indicators and price-cycle patterns could predict short-term stock movements.
 
-I built automated data pipelines across four timeframes, extracting over 200,000 historical data points, and engineered a library of 20+ technical indicators alongside custom causal smoothing filters. I then designed and compared five trading strategies, including slope-based cycle detection, MACD-based signals, and an LSTM sequence model, validating each through multi-window backtesting against a fee-adjusted Buy & Hold benchmark. Alongside this, I ran a seasonality study across 25 years of price history, including outlier detection to separate genuine market moves from noise.
+This was my first substantial experience with independent research, taking an idea from initial exploration through implementation and evaluation. One of the biggest challenges was learning to distinguish promising results from genuinely reliable ones. Some approaches initially appeared highly successful but lost much of their effectiveness once I accounted for future-data leakage, transaction costs, and changing market conditions. Beyond the technical work, the experience taught me to question my own results, deal with uncertainty, and approach problems with greater patience and skepticism. It also gave me my first real experience with the challenges of experimental research.
 
-The real challenge was rarely the modeling itself, but everything around it: pulling meaningful signal out of noisy, imperfect market data, and searching for approaches actually suited to the environment, where the same method could behave very differently depending on the stock, the timeframe, or the general market conditions at the time. It left me with a much sharper sense of how to test whether a pattern is genuinely real, rather than just building something that looks convincing on paper.
+[View the full project description](https://hoseinn-gh.github.io/portfolio/951_AI_Trading/)
 
 Computer Vision Cup
 ======
