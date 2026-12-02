@@ -1,5 +1,5 @@
 ---
-title: "FPGA Hardware Accelerator for JPEG AI"
+title: "FPGA Hardware Accelerator for JPEG AI (Research)"
 excerpt: "An ongoing B.Sc. final project implementing the JPEG AI learned image compression model on FPGA."
 collection: portfolio
 ---
