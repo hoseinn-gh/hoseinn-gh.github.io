@@ -1,5 +1,5 @@
 ---
-title: "AI-Based Trading"
+title: "AI-Based Trading (Research)"
 excerpt: "Research project testing whether technical indicators and price-cycle structure can beat a fee-adjusted Buy & Hold, with a focus on honest validation."
 collection: portfolio
 ---
