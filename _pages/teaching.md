@@ -61,8 +61,8 @@ lab. Having taught the course twice already, I had a clear sense of which
 concepts reliably cause trouble and could design exercises that met them
 directly.
 
-**Research Project**
-
+Research Project
+======
 *AI-Based Trading, France (Remote), Summer 2025*
 
 An independent research project investigating whether technical indicators and price-cycle patterns could predict short-term stock movements.
