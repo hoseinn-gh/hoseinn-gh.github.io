@@ -32,12 +32,16 @@ and computer vision, with their eventual hardware in mind, and designing
 hardware, especially FPGA and ASIC accelerators, around the structure of
 the algorithms that will run on it.
 
-Projects
+Research Projects
 ======
 * **FPGA Hardware Accelerator for JPEG AI:** ongoing B.Sc. final project supervised by
   [Dr. Nader Karimi](https://scholar.google.com/citations?user=mZGNr2QAAAAJ&hl=en),
   implementing the JPEG AI learned image compression model in hardware and aiming to
   improve its speed, resource usage or energy consumption.
+* **AI-Based Trading:** research project comparing five trading strategies, including an LSTM model, using multi-window backtesting against a fee-adjusted Buy & Hold benchmark.
+
+Projects
+======
 * **Real-Time FPGA Image Processing Pipeline:** a streaming Verilog datapath for
   median denoising and Laplacian edge detection, processing one pixel per clock
   with no external frame buffer.
@@ -55,7 +59,6 @@ Experience
   Fall 2026.
 * **Teaching Assistant, Computer Architecture,** Isfahan University of Technology,
   Winter 2025.
-* **Research Project,** AI-Based Trading, France (Remote), Summer 2025.
 * **Scientific and Organizing Team,** IUT Computer Vision Cup, Spring 2025.
 
 More detail and additional experiences under [Experience]({{ base_path }}/experience/).
