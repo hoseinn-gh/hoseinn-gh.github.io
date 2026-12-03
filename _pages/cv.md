@@ -76,4 +76,4 @@ Skills
 
 Languages
 ======
-* Persian (native), English (fluent), French (beginner)
+* Persian (native), English (IELTS Academic 7.5, Nov 2026), French (beginner)
